@@ -1,0 +1,33 @@
+# Data (not shipped)
+data/raw/
+data/*.jsonl
+
+# Experiment outputs (not shipped)
+results/
+state/
+logs/
+figures/**
+!figures/.gitkeep
+
+# Model checkpoints and adapters
+ckpt_*/
+checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.ipynb_checkpoints/
